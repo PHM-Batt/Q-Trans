@@ -1,0 +1,5 @@
+{
+  "early_cycle_threshold": 100,
+  "charge_discharge_length": 300,
+  "metric_aggregation": "sample"
+}
